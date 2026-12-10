@@ -1,0 +1,20 @@
+{
+  "name": "jaipur-travel-packages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node -r ./scripts/node16-crypto.cjs ./node_modules/vite/bin/vite.js --host 127.0.0.1",
+    "build": "node -r ./scripts/node16-crypto.cjs ./node_modules/vite/bin/vite.js build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^8.4.2"
+  }
+}
