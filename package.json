@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "homepage": "https://rchauhannodeawsreact.github.io/Travel-website-Tejveer-Villa",
   "scripts": {
-    "dev": "node -r ./scripts/node16-crypto.cjs ./node_modules/vite/bin/vite.js --host 127.0.0.1",
-    "build": "node -r ./scripts/node16-crypto.cjs ./node_modules/vite/bin/vite.js build",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
     "start": "node server.js"
   },
   "dependencies": {
