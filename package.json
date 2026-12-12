@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "homepage": "https://rchauhannodeawsreact.github.io/Travel-website-Tejveer-Villa",
+  "engines": {
+    "node": "25.x"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
@@ -15,7 +18,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^4.5.14"
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
   }
 }

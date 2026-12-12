@@ -4,6 +4,8 @@ A responsive React travel landing page served as a static production build by Ex
 
 ## Run locally
 
+Use Node.js 25 (the project version is recorded in `.nvmrc`).
+
 ```sh
 npm install
 npm run dev
